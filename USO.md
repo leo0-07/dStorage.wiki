@@ -1,5 +1,5 @@
 Iniciando o uso da classe:
-Como todas as bibliotecas para o python c importação do objeto raiz da classe é feito a partir
+Como todas as bibliotecas para o python a importação do objeto raiz da classe é feito a partir
 da seguinte sintaxe:
 from dStorage.core import dStorage.
 
