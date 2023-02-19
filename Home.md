@@ -1,7 +1,5 @@
 # Welcome to dStorage library documentation
-
-![Alt text](img/dStorage.png "data storage")
-
+![data storage](https://github.com/leo0-07/dStorage/blob/master/img/dStorage.png)
 This library try create one simple and small data structure with database and user interface.
 
 The library act with bidimensional arrays concept.
