@@ -1,4 +1,6 @@
-Welcome to dStorage library documentation
+# Welcome to dStorage library documentation
+
+![Alt text](img/dStorage.png "data storage")
 
 This library try create one simple and small data structure with database and user interface.
 
